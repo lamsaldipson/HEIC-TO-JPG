@@ -8,7 +8,11 @@ I built this project while learning Python. I wanted a way to open photos shared
 
 Here is a GIF showing the application:
 
-![HEIC to JPEG Converter demo]([https://github.com/user-attachments/assets/ea7301cf-21b0-4865-a327-186eff3f609d](https://github-production-user-asset-6210df.s3.amazonaws.com/263046192/717703565-ea7301cf-21b0-4865-a327-186eff3f609d.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T143901Z&X-Amz-Expires=300&X-Amz-Signature=df661c43424cf0469fd7d060065f37f4b21400beb4333c0c21e1a3fa9def0fcf&X-Amz-SignedHeaders=host&response-content-type=video%2Fmp4))
+![HEIC to JPEG Converter demo](
+
+https://github.com/user-attachments/assets/1323b311-6056-4044-bb37-3dda19e00a33
+
+)
 
 ## Features
 
